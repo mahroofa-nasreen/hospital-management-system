@@ -1,0 +1,210 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Management System</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+        }
+        header {
+            background-color: #0a6ebd;
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .hero h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+        .hero p {
+            font-size: 18px;
+        }
+        section {
+            padding: 50px 30px;
+        }
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0a6ebd;
+        }
+        .about p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 16px;
+            line-height: 1.6;
+            text-align: center;
+        }
+
+        .doctor-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+        .doctors {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .doctor-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .doctor-card h4 {
+            margin: 10px 0 5px;
+        }
+        .doctor-card p {
+            color: #555;
+            font-size: 14px;
+        }
+        .registration-form {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .registration-form label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .registration-form input, .registration-form select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        .registration-form button {
+            margin-top: 20px;
+            width: 100%;
+            padding: 12px;
+            background-color: #0a6ebd;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .registration-form button:hover {
+            background-color: #084f8a;
+        }
+        footer {
+            background-color: #0a6ebd;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>City Care Hospital</h1>
+    <nav>
+        <a href="">Home</a>
+        <a href="#">About</a>
+        <a href="/doctorlist/">Doctors List</a>
+        
+        <a href="/department/">Department</a>
+        <a href="/login/">Login</a>
+
+
+        
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h2>Welcome to City Care Hospital</h2>
+    <p>Providing quality healthcare with compassion and care</p>
+</div>
+
+<section class="about" id="about">
+    <h2 class="section-title">About Us</h2>
+    <p>
+        City Care Hospital is committed to delivering high-quality medical services using modern technology
+        and experienced healthcare professionals. Our goal is to ensure patient safety, comfort, and
+        satisfaction at every step of treatment.
+    </p>
+</section>
+
+<section id="doctors">
+    <h2 class="section-title">Our founders</h2>
+
+    <div class="doctors">
+        <div class="doctor-card">
+            <img src="{% static 'images/ayesha.png' %}" alt="Dr. Ayesha Rahman">
+            <h4>Dr. Ayesha Rahman</h4>
+            <p>General Physician</p>
+        </div>
+
+        <div class="doctor-card">
+            <img src="{% static 'images/rahul.png' %}" alt="Dr. Rahul Menon">
+
+            <h4>Dr. Rahul Menon</h4>
+            <p>Cardiologist</p>
+        </div>
+        
+
+        <div class="doctor-card">
+            <img src="{% static 'images/sneha.png' %}" alt="Dr.Sneha Nair">
+            <h4>Dr. Sneha Nair</h4>
+            <p>Gynecologist</p>
+        </div>
+
+        <div class="doctor-card">
+            <img src="{% static 'images/rahul.png' %}" alt="Dr. Arjun Patel">
+            <h4>Dr. Arjun Patel</h4>
+            <p>Orthopedic</p>
+        </div>
+
+        <div class="doctor-card">
+            <img src="{% static 'images/farah.png' %}" alt="Dr. Farah Khan">
+            <h4>Dr. Farah Khan</h4>
+            <p>Dermatologist</p>
+        </div>
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2026 City Care Hospital | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
